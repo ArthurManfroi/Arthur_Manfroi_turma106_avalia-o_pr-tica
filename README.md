@@ -1,0 +1,1 @@
+# Arthur_Manfroi_turma106_avalia-o_pr-tica
